@@ -17,7 +17,7 @@ The solution combines:
 
 ---
 
-## 📌 Business Objective
+## Business Objective
 
 > Provide a unified view of Classic Models’ sales and purchases to support decisions on **profitable product lines, key markets, and high-value customers**.
 
@@ -31,7 +31,7 @@ Specifically, the report answers:
 
 ---
 
-## 🧩 Dataset
+## Dataset
 
 - Source: **Classic Models** sample sales data (orders, customers, products, offices)
 - Main table: `Sales Data for Power BI`
@@ -41,7 +41,7 @@ Specifically, the report answers:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Power BI Desktop**
   - Data Model, Relationships
@@ -55,7 +55,7 @@ Specifically, the report answers:
 
 ---
 
-## 📊 Power BI Report – Highlights
+## Power BI Report – Highlights
 
 ### Page 2 – Sales Overview (Decomposition Tree & Time Analysis)
 
@@ -93,7 +93,7 @@ These allow users to drill into specific regions, product lines, and customer se
 
 ---
 
-## 📈 Excel Analysis – Purchase & Customer Behavior
+## Excel Analysis – Purchase & Customer Behavior
 
 In addition to Power BI, exploratory purchase and customer analysis was done in Excel:
 
@@ -117,7 +117,7 @@ These Excel views complement the Power BI report and demonstrate traditional BI 
 
 ---
 
-## 🔍 Key Insights and Findings
+## Key Insights and Findings
 #### 1. Classic Cars Dominate Revenue
 
 - Classic Cars is the strongest product line by a large margin, generating the highest total sales and profit.
@@ -172,9 +172,9 @@ These Excel views complement the Power BI report and demonstrate traditional BI 
 
 - Indicates credit capacity directly affects sales potential.
 
-## 🧮 Key DAX Measures
+## Key DAX Measures
 
-### 🔹 Average Sales Value per Order
+### Average Sales Value per Order
 
 ```DAX
 Average Sales Value per Order =
@@ -184,7 +184,7 @@ DIVIDE(
 )
 ```
 
-### 🔹 Net Profit
+### Net Profit
 
 ```DAX
 Net Profit =
@@ -196,7 +196,7 @@ RETURN
     SalesValue - CostValue
 ```
 
-### 🔹 Sales Value MoM%
+### Sales Value MoM%
 
 ```DAX
 sales_value MoM% =
@@ -219,7 +219,7 @@ IF(
 )
 ```
 
-### 🔹 Sales Value YTD
+### Sales Value YTD
 
 ```DAX
 sales_value YTD =
@@ -236,7 +236,7 @@ IF(
 )
 ```
 
-### 🔹 Selected Metric (Dynamic Toggle Between Sales & Net Profit)
+### Selected Metric (Dynamic Toggle Between Sales & Net Profit)
 
 ```DAX
 Selected Metric =
@@ -254,19 +254,19 @@ RETURN
     )
 ```
 
-## 🔗 Data Model
+## Data Model
 
 ![ModelView](screenshots/model-view.png)
 
-## 📊 Power BI Dashboard Screenshots
+## Power BI Dashboard Screenshots
 
 ### Page 1 – Sales Dashboard
 ![Page1](screenshots/classic-models-page_1.png)
 
-### 📄 Page 2 – Profit Decomposition
+### Page 2 – Profit Decomposition
 ![Page 1](screenshots/classic-models-page_2.png)
 
-## 📈 Excel Purchase Analysis
+## Excel Purchase Analysis
 
 ### Excel Dashboard for Purchase Analysis
 ![ExcelDashboard](excel-analysis-screenshots/excel-dashboard.png)
@@ -283,7 +283,7 @@ RETURN
 ### Purchase Orders Heatmap
 ![Heatmap](excel-analysis-screenshots/purchase-orders-heatmap.png)
 
-## 📁 Project Structure
+## Project Structure
 ```
 Classic-Models-Purchase-Analysis/
 │
